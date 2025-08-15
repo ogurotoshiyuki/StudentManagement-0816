@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cd2c634e-d5d0-4ebf-89c5-48d4ff0f711e" name="変更" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/StudentManagement.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dictionaries/project.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Permanent_Script_Dependencies.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules/StudentManagement1.main.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules/StudentManagement1.main.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/hs_err_pid22264.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/java/raisetech/StudentManagement1/Application.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/java/raisetech/StudentManagement1/ServletInitializer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/java/raisetech/StudentManagement1/controller/StudentController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/java/raisetech/StudentManagement1/controller/converter/StudentConverter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/java/raisetech/StudentManagement1/data/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/java/raisetech/StudentManagement1/data/StudentsCourses.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/java/raisetech/StudentManagement1/domain/StudentDetail.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/java/raisetech/StudentManagement1/repository/StudentRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/java/raisetech/StudentManagement1/service/StudentService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/mapper/StudentMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/static/background2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/static/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/templates/deletedStudentList.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/templates/editStudent.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/templates/menu.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/templates/registerStudent.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/templates/restoreStudent.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/templates/studentList.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/main/resources/templates/studentsCoursesList.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/StudentManagement1/src/test/java/raisetech/StudentManagement1/StudentManagement1ApplicationTests.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$/StudentManagement">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="StudentManagement1" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "ogurotoshiyuki"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/ogurotoshiyuki/StudentManagement-0815.git",
+    "accountId": "2e68aa89-e8b9-4cc6-9765-983bfa2a1d0a"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="31OIKZCBtFj8k2cxGAB9sLVJoBS" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main　POST",
+    "last_opened_file_path": "C:/Users/Oguro/Desktop/職業訓練/StudentManagement-0816"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="デフォルトタスク">
+      <changelist id="cd2c634e-d5d0-4ebf-89c5-48d4ff0f711e" name="変更" comment="" />
+      <created>1755388629254</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755388629254</updated>
+    </task>
+    <servers />
+  </component>
+</project>
